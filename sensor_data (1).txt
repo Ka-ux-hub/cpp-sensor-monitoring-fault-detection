@@ -1,0 +1,7 @@
+SensorID,Type,Reading,Unit
+TEMP-001,Temperature,72.5,C
+TEMP-002,Temperature,95.2,C
+PRES-001,Pressure,8.5,bar
+PRES-002,Pressure,11.2,bar
+VIB-001,Vibration,6.2,mm/s
+VIB-002,Vibration,12.5,mm/s
